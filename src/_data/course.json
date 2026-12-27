@@ -1071,17 +1071,6 @@
      "primary": true
     },
     {
-     "id": "gradient-descent-statquest",
-     "title": "Gradient Descent (StatQuest)",
-     "kind": "video",
-     "link": "https://youtu.be/sDv4f4s2SB8?si=TrI_ge8kywlfgmrv",
-     "topics": [
-      "logistic-regression",
-      "optimization"
-     ],
-     "primary": true
-    },
-    {
      "id": "cornell-cs4780-3",
      "title": "Cornell CS4780",
      "kind": "reading",
@@ -1191,16 +1180,6 @@
      ]
     },
     {
-     "id": "gradient-descent-3b1b",
-     "title": "Gradient Descent (3b1b)",
-     "kind": "video",
-     "link": "https://youtu.be/IHZwWFHWa-w?si=Kn21ycaonExUo5Br",
-     "topics": [
-      "logistic-regression",
-      "optimization"
-     ]
-    },
-    {
      "id": "softmax-zhou",
      "title": "Softmax (Zhou)",
      "kind": "blogpost",
@@ -1230,16 +1209,6 @@
       "linear-regression",
       "optimization",
       "regularization"
-     ]
-    },
-    {
-     "id": "visualizing-gradient-descent",
-     "title": "Visualizing Gradient Descent",
-     "kind": "notebook",
-     "link": "https://www.kaggle.com/code/christianwittmann/visualizing-gradient-descent-in-3d",
-     "topics": [
-      "logistic-regression",
-      "optimization"
      ]
     },
     {
@@ -1369,17 +1338,6 @@
    "pages": {},
    "resources": [
     {
-     "id": "gradient-descent-statquest",
-     "title": "Gradient Descent (StatQuest)",
-     "kind": "video",
-     "link": "https://youtu.be/sDv4f4s2SB8?si=TrI_ge8kywlfgmrv",
-     "topics": [
-      "logistic-regression",
-      "optimization"
-     ],
-     "primary": true
-    },
-    {
      "id": "logistic-regression-mlu",
      "title": "Logistic Regression (MLU)",
      "kind": "blogpost",
@@ -1453,16 +1411,6 @@
      ]
     },
     {
-     "id": "gradient-descent-3b1b",
-     "title": "Gradient Descent (3b1b)",
-     "kind": "video",
-     "link": "https://youtu.be/IHZwWFHWa-w?si=Kn21ycaonExUo5Br",
-     "topics": [
-      "logistic-regression",
-      "optimization"
-     ]
-    },
-    {
      "id": "a-gentle-introduction-to-cross-entropy-for-machine-learning",
      "title": "A Gentle Introduction to Cross-Entropy for Machine Learning",
      "kind": "blogpost",
@@ -1500,16 +1448,6 @@
      ]
     },
     {
-     "id": "visualizing-gradient-descent",
-     "title": "Visualizing Gradient Descent",
-     "kind": "notebook",
-     "link": "https://www.kaggle.com/code/christianwittmann/visualizing-gradient-descent-in-3d",
-     "topics": [
-      "logistic-regression",
-      "optimization"
-     ]
-    },
-    {
      "id": "numpy-lr-and-gd",
      "title": "Numpy LR and GD",
      "kind": "notebook",
@@ -1527,7 +1465,36 @@
    "title": "Gradient Descent",
    "unit": 1,
    "pages": {},
-   "resources": []
+   "resources": [
+    {
+     "id": "gradient-descent-statquest",
+     "title": "Gradient Descent (StatQuest)",
+     "kind": "video",
+     "link": "https://youtu.be/sDv4f4s2SB8?si=TrI_ge8kywlfgmrv",
+     "topics": [
+      "gradient-descent"
+     ],
+     "primary": true
+    },
+    {
+     "id": "gradient-descent-3b1b",
+     "title": "Gradient Descent (3b1b)",
+     "kind": "video",
+     "link": "https://youtu.be/IHZwWFHWa-w?si=Kn21ycaonExUo5Br",
+     "topics": [
+      "gradient-descent"
+     ]
+    },
+    {
+     "id": "visualizing-gradient-descent",
+     "title": "Visualizing Gradient Descent",
+     "kind": "notebook",
+     "link": "https://www.kaggle.com/code/christianwittmann/visualizing-gradient-descent-in-3d",
+     "topics": [
+      "gradient-descent"
+     ]
+    }
+   ]
   },
   "svm": {
    "title": "Support Vector Machines",
