@@ -11,11 +11,44 @@
    "end": "2027-05-07"
   },
   "meets": {
-   "days": "MW"
+   "days": "MW",
+   "time": "3:30 PM - 4:45 PM",
+   "room": "136 Debart"
   },
   "site": "https://30124.williamtheisen.com"
  },
- "staff": [],
+ "staff": [
+  {
+   "name": "Bill Theisen",
+   "netid": "wtheisen",
+   "role": "instructor",
+   "title": "Professor",
+   "hours": [
+    {
+     "day": "Tuesday",
+     "time": "1:00 PM - 4:00 PM",
+     "room": "350 Fitz"
+    },
+    {
+     "day": "Thursday",
+     "time": "1:00 PM - 4:00 PM",
+     "room": "350 Fitz"
+    }
+   ]
+  },
+  {
+   "name": "Aarohi Srivastava",
+   "netid": "asrivas2",
+   "role": "ta",
+   "hours": []
+  },
+  {
+   "name": "Chihiro Taguchi",
+   "netid": "ctaguchi",
+   "role": "ta",
+   "hours": []
+  }
+ ],
  "sections": [
   {
    "name": "Unit 01: Machine Learning",
