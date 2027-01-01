@@ -2,7 +2,7 @@
  * A page for each exam and each practice packet (packet-NN). Exam documents aren't in the course data, so an exam page
  * says its materials come after the exam; a packet links its document and, once posted, its solutions.
  */
-const { course, assignments } = require('../../lib/course.js');
+const { course, assignments, dateTBA } = require('../../lib/course.js');
 const { studentLinks } = require('../../lib/coursework.js');
 
 function weekdayDate(iso) {
@@ -18,7 +18,7 @@ const packets = assignments.filter(a => a.series === 'packet').map(a => ({
 
 const exams = course.exams.map((exam, i) => {
   const number = String(i + 1).padStart(2, '0');
-  return { title: exam.name, slug: `exam_${number}`, number, isPractice: false, date: weekdayDate(exam.date), link: '', solutionsLink: '' };
+  return { title: exam.name, slug: `exam_${number}`, number, isPractice: false, date: dateTBA(exam.name) ? 'TBA' : weekdayDate(exam.date), link: '', solutionsLink: '' };
 });
 
 // an exam and its packet link each other, when both are there
