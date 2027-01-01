@@ -323,7 +323,7 @@
      "date": "2027-05-05",
      "weekday": "Wed",
      "kind": "exam",
-     "title": "Exam 02",
+     "title": "Exam 02 (date TBA)",
      "due": [
       "packet-02"
      ]
@@ -4124,7 +4124,7 @@
    ]
   },
   {
-   "name": "Exam 02",
+   "name": "Exam 02 (date TBA)",
    "date": "2027-05-05",
    "topics": [
     "eval",
